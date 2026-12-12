@@ -3,3 +3,5 @@ networkx
 pandas
 dimod
 dwave-ocean-sdk
+matplotlib
+
