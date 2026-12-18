@@ -137,7 +137,7 @@ Ejecuta las celdas en orden hasta la comparativa. Obtendrás cuatro grafos y tre
 
 - **V1.** Para usar solo CPU, omite la celda de `DWaveSampler` y la creación de `qpu_sampler` dentro del bucle. Deja `samplers = [sa_sampler]`. En local, omite la descarga de Colab y guarda el DataFrame con `df.drop(columns=["Mejor muestra"]).to_excel("resultados_v1.xlsx", index=False)`.
 - **V2.** Con `USE_QPU = True` se ejecutan SA y QPU sobre el mismo QUBO. Para reproducir la batería principal usa `sizes = [10, 20, 50]`, `K_values = [5, 10]` y `probabilities = [0.02, 0.10, 0.20]`.
-- **V2 con paleta amplia.** El Excel publicado contiene únicamente SA con `K_values = [100]`. El cuaderno incluye también 200 en la lista de colores. Mantén `USE_QPU = False` para este ensayo.
+- **V2.1 con paleta amplia.** El experimento utiliza `K_values = [100]` y `USE_QPU = False`. La resolución se realiza mediante Simulated Annealing sobre CPU.
 - **V3.** Ejecuta primero con `USE_QPU = False`. En la misma sesión, cambia a `True` y vuelve a ejecutar la configuración, los experimentos, la comparativa y la exportación. Si se reinicia la sesión, la configuración publicada espera un Excel previo de SA con 153 filas en `~/Downloads/One_Hot_Minimize_Colors_Resultados_Mixto.xlsx`. La exportación final usa la carpeta `~/Downloads`.
 - **Logarítmica.** Las dos últimas celdas del cuaderno principal contienen las baterías con seis colores. El estudio de potencias de dos se ejecuta en su propio cuaderno.
 
